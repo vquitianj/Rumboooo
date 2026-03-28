@@ -1,0 +1,481 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+*{
+    /* margen externo */
+    margin:0;
+    /* margen interno */
+    padding: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Crar vaiables CSS*/
+:root{
+    --primary-color:#eeee48;
+    --secondary-color:#057aff;
+    --titulos:40px;
+    --parrafos:20px;
+
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+header{
+    width: 100%;
+    /* vh = viewport height (altura de la pantalla)*/
+    height: 100vh;
+    position: relative;
+    /* para salir de una carpeta en cuañlquier lenguaje = ../ */
+    background: url("../img/bg-header.png");
+    /* cover = que cubra todo */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+/* display: flex; = propiedad aplicada al contenedor padre para que los elementos esten los unos al lado de los otros */
+
+header nav{
+    width: 70%;
+    background-color: transparent;
+    /* centrar el objeto */
+    margin: 0 auto;
+    display: flex;
+    /* alinear de manera horizontal */
+    justify-content: space-between ;
+    /* alinear de manera vertical */
+    align-items: center;
+    padding-top: 40px;
+}
+
+/* las clases se llaman con .
+    los id se llaman con #
+*/
+header nav .logo{
+    transition: .5s;
+}
+
+header nav .logo:hover{
+    transform: scale(0.9);
+}
+
+header nav .menu{
+    display: flex;
+
+}
+
+/* por norma tecnica deben de haber solo 3 selectores */
+nav .menu li{
+    margin: 0 20px;
+    list-style: none;
+}
+
+.menu li a{
+    color:#ffffff;
+    font-size: var(--parrafos);
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: .5s;
+
+}
+
+
+.menu li a:hover{
+    border-bottom: 2px solid #521616;
+    border-top: 2px solid #fff;
+}
+
+header #hero{
+    width: 50%;
+    min-width: 650px;
+    text-align: center ;
+    margin: 200px auto;
+}
+
+header #hero img{
+    transition: .5s;
+    cursor: pointer;
+}
+
+header #hero img:hover{
+    transform: rotate(360deg);
+}
+
+
+header #hero h1{
+    color: var(--primary-color);
+    font-size: var(--titulos);
+
+}
+
+header #hero p{
+    color: #fff;
+    font-size: 30px;
+    
+}
+
+header #hero button{
+    margin-top: 90px;
+    background: var(--primary-color);
+    padding: 10px;
+    font-size: 30px;
+    color: #999;
+    border-color: transparent;
+    border-radius: 10px;
+    transition: .5s;
+    cursor: pointer;
+}
+
+header #hero button:hover{
+    border-color: #000;
+
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+#planes{
+    width: 100%;
+    text-align: center;
+    padding: 180px 0;
+    background: #f7f771a1;
+
+}
+
+#planes h2{
+    font-size: var(--titulos);
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+#planes p{
+    font-size: var(--parrafos);
+    color: #000;   
+}
+
+#planes .fila{
+    width: 70%;
+    min-width: 1000px;
+    display: flex;
+    margin: 60px auto;
+    justify-content: space-around;
+
+}
+
+#planes .fila .col-plan{
+    position: relative;
+}
+
+.fila .col-plan h3{
+    text-transform: uppercase;
+    color: var(--primary-color);
+    font-size: 25px;
+    position: absolute;
+    top: 100px;
+    width: 100%;
+    text-align: center;
+    z-index: 9;
+}
+
+.fila .col-plan img{
+    transition: .2s;
+}
+
+.fila .col-plan img:hover{
+    border-radius: 60%;
+}
+
+
+#destinos{
+    width: 100%;
+    text-align: center;
+    padding: 120px 0 40px;
+    background: url("../img/bg-destinos.png");
+    background-size: cover;
+}
+
+#destinos h2{
+    font-size: var(--titulos);
+    color: var(--primary-color);
+    margin-bottom: 50px;
+    font-weight: 700;
+
+}
+
+#destinos .fila{
+    display: flex;
+    justify-content: space-between;
+    width: 64%;
+    margin: 50px auto;
+}
+
+.fila .col-destinos{
+    width: 50%;
+    text-align: center;
+}
+
+
+.fila .col-destinos h3{
+    color: #fff;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+#contacto{
+    width: 100%;
+    position: relative;
+    text-align: center;
+    padding: 100px 0 120px;
+        background: linear-gradient(135deg, #e8f5e9, #f9ffa4);/* 🔥 degradado */
+}
+
+/* Título */
+#contacto h2{
+    font-size: var(--titulos);
+    margin-bottom: 30px;
+    color: #2e2e2e;
+    letter-spacing: 2px;
+}
+
+/* Texto */
+#contacto p {
+    font-size: var(--parrafos);
+    margin-bottom: 50px;
+    color: #444;
+}
+
+/* Formulario */
+#contacto form{
+    width: 50%;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.2); /* glass effect */
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+/* Filas */
+#contacto form .fila {
+    display: flex;
+    justify-content: center;
+}
+
+/* Inputs */
+form .fila input{
+    width: 50%;
+    padding: 12px 15px;
+    font-size: var(--parrafos);
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #f5f5f5;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* Select */
+form .fila select{
+    width: 53%;
+    padding: 12px 15px;
+    font-size: var(--parrafos);
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #f5f5f5;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+/* Efecto cuando haces click */
+form .fila input:focus,
+form .fila select:focus{
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    transform: scale(1.03);
+}
+
+/* Botón */
+form button{
+    background: linear-gradient(135deg, #9ccc65, #7cb342);
+    color:#fff;
+    margin-top: 40px;
+    padding: 14px 35px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Hover botón */
+form button:hover{
+    background: linear-gradient(135deg, #7cb342, #558b2f);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* Footer */
+footer{
+    background: #000;
+    text-align: center;
+    padding: 30px;
+    color: #fff;
+    font-size: 16px;
+}
+
+/* Responsive 🔥 */
+@media (max-width: 768px){
+    #contacto form{
+        width: 90%;
+    }
+
+    #contacto form .fila{
+        flex-direction: column;
+    }
+
+    form .fila input,
+    form .fila select{
+        width: 100%;
+    }
+}
+
+
+/* SECCIÓN NOSOTROS */
+#nosotros {
+    background: #f2f4f7;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* TÍTULO */
+#nosotros h2 {
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* TEXTO PRINCIPAL */
+#nosotros p {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* CONTENEDOR */
+#nosotros .fila {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* TARJETAS */
+.col-nosotros {
+    background: #ffffff;
+    padding: 25px;
+    width: 260px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* EFECTO HOVER */
+.col-nosotros:hover {
+    transform: translateY(-8px);
+}
+
+/* TÍTULOS DE TARJETAS */
+.col-nosotros h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+/* TEXTO TARJETAS */
+.col-nosotros p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* TARJETA DE ABAJO (VALORES) */
+.col-nosotros:last-child {
+    margin-top: 20px;
+}
+
+/* ========================= */
+/* 📱 DISEÑO PARA CELULARES */
+/* ========================= */
+@media (max-width: 768px) {
+
+    /* NAV */
+    nav {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav .menu {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    nav .menu li {
+        margin: 10px 0;
+    }
+
+    /* HERO */
+    #hero {
+        padding: 80px 20px;
+    }
+
+    #hero h1 {
+        font-size: 40px;
+    }
+
+    #hero p {
+        font-size: 14px;
+    }
+
+    /* FILAS (todo en columna) */
+    .fila {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* TARJETAS */
+    .col-plan,
+    .col-destinos,
+    .col-nosotros {
+        width: 90%;
+    }
+
+    /* DESTINOS IMÁGENES */
+    .col-destinos img {
+        width: 120px;
+        height: 120px;
+    }
+
+    /* FORMULARIO */
+    #contacto input,
+    #contacto select {
+        width: 90%;
+    }
+
+    /* BOTONES MÁS GRANDES EN CELULAR */
+button {
+    font-size: 16px;
+}
+
+/* TEXTO MÁS LEGIBLE */
+p {
+    font-size: 15px;
+}
+
+/* ESPACIO ENTRE SECCIONES */
+section {
+    padding: 50px 15px;
+}
+}
