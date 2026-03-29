@@ -132,8 +132,7 @@ header #hero button:hover{
 }
 
 main {
-    max-width: 1200px;
-    margin: 0 auto;
+    width: 100%;
 }
 #planes{
     width: 100%;
@@ -409,73 +408,87 @@ footer{
 /* ========================= */
 /* 📱 DISEÑO PARA CELULARES */
 /* ========================= */
-@media (max-width: 768px) {
+@media (max-width: 768px){
 
     /* NAV */
-    nav {
+    header nav{
         flex-direction: column;
-        padding: 15px;
+        width: 90%;
     }
 
-    nav .menu {
-        flex-direction: column;
-        margin-top: 10px;
-    }
-
-    nav .menu li {
-        margin: 10px 0;
-    }
-
-    /* HERO */
-    #hero {
-        padding: 80px 20px;
-    }
-
-    #hero h1 {
-        font-size: 40px;
-    }
-
-    #hero p {
-        font-size: 14px;
-    }
-
-    /* FILAS (todo en columna) */
-    .fila {
+    nav .menu{
         flex-direction: column;
         align-items: center;
     }
 
-    /* TARJETAS */
-    .col-plan,
-    .col-destinos,
-    .col-nosotros {
+    nav .menu li{
+        margin: 10px 0;
+    }
+
+    /* HERO 🔥 (arregla el problema grande) */
+    header #hero{
+        width: 90%;
+        min-width: unset; /* 👈 CLAVE */
+        margin: 120px auto;
+    }
+
+    header #hero h1{
+        font-size: 28px;
+    }
+
+    header #hero p{
+        font-size: 18px;
+    }
+
+    header #hero button{
+        font-size: 18px;
+        margin-top: 40px;
+    }
+
+    /* PLANES 🔥 */
+    #planes .fila{
+        flex-direction: column;
+        width: 90%;
+        min-width: unset; /* 👈 CLAVE */
+    }
+
+    #planes .fila .col-plan{
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    /* DESTINOS */
+    #destinos .fila{
+        flex-direction: column;
         width: 90%;
     }
 
-    /* DESTINOS IMÁGENES */
-    .col-destinos img {
-        width: 120px;
-        height: 120px;
+    .fila .col-destinos{
+        width: 100%;
+        margin-bottom: 30px;
     }
 
-    /* FORMULARIO */
-    #contacto input,
-    #contacto select {
+    /* NOSOTROS */
+    #nosotros .fila{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .col-nosotros{
         width: 90%;
     }
 
-    /* BOTONES MÁS GRANDES EN CELULAR */
-button {
-    font-size: 16px;
-}
+    /* CONTACTO */
+    #contacto form{
+        width: 90%;
+    }
 
-/* TEXTO MÁS LEGIBLE */
-p {
-    font-size: 15px;
-}
+    #contacto form .fila{
+        flex-direction: column;
+    }
 
-/* ESPACIO ENTRE SECCIONES */
-section {
-    padding: 50px 15px;
-}
+    form .fila input,
+    form .fila select{
+        width: 100%;
+    }
 }
